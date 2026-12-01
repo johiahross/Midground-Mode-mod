@@ -1,0 +1,17 @@
+{
+  "matter_scanner_open": {
+    "sounds": [
+      { "name": "minecraft:block.iron_trapdoor.open", "type": "event", "volume": 0.65, "pitch": 1.2 }
+    ]
+  },
+  "matter_scanner_scan": {
+    "sounds": [
+      { "name": "minecraft:block.beacon.ambient", "type": "event", "volume": 0.45 }
+    ]
+  },
+  "wayfinder_activate": {
+    "sounds": [
+      { "name": "minecraft:block.note_block.chime", "type": "event", "volume": 0.55, "pitch": 1.4 }
+    ]
+  }
+}

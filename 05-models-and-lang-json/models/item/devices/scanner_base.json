@@ -1,0 +1,238 @@
+{
+  "parent": "midgroundmode:item/devices/scanner_pose",
+  "elements": [
+    {
+      "name": "Lower perimeter",
+      "from": [2.75, 4.1, 2.65],
+      "to": [13.25, 4.75, 13.55],
+      "faces": {
+        "north": {"uv": [0.0, 0.0, 3.0, 1.0], "texture": "#hardware"},
+        "east": {"uv": [0.0, 0.0, 3.0, 1.0], "texture": "#hardware"},
+        "south": {"uv": [0.0, 0.0, 3.0, 1.0], "texture": "#hardware"},
+        "west": {"uv": [0.0, 0.0, 3.0, 1.0], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.0, 1.0], "texture": "#hardware"},
+        "down": {"uv": [5.5, 9.0, 10.5, 13.375], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Graphite chassis",
+      "from": [2.34, 4.55, 2.82],
+      "to": [13.66, 6.3, 13.62],
+      "faces": {
+        "north": {"uv": [11.0, 6.75, 14.5, 7.75], "texture": "#hardware"},
+        "east": {"uv": [3.5, 0.0, 7.0, 1.25], "texture": "#hardware"},
+        "south": {"uv": [5.5, 6.75, 10.5, 8.5], "texture": "#hardware"},
+        "west": {"uv": [3.5, 0.0, 7.0, 1.25], "texture": "#hardware"},
+        "up": {"uv": [3.5, 0.0, 7.0, 1.25], "texture": "#hardware"},
+        "down": {"uv": [3.5, 0.0, 7.0, 1.25], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Upper deck",
+      "from": [2.54, 6.28, 2.78],
+      "to": [13.46, 6.48, 13.63],
+      "faces": {
+        "north": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "east": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "south": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "west": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "up": {"uv": [0.0, 6.75, 5.0, 11.125], "texture": "#hardware"},
+        "down": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Left metal bumper",
+      "from": [2.18, 4.83, 3.58],
+      "to": [2.76, 6.53, 12.77],
+      "faces": {
+        "north": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "east": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "south": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "west": {"uv": [11.0, 6.75, 14.5, 7.75], "texture": "#hardware"},
+        "up": {"uv": [7.5, 0.0, 10.75, 1.0], "texture": "#hardware"},
+        "down": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Right metal bumper",
+      "from": [13.24, 4.83, 3.58],
+      "to": [13.82, 6.53, 12.77],
+      "faces": {
+        "north": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "east": {"uv": [11.0, 6.75, 14.5, 7.75], "texture": "#hardware"},
+        "south": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "west": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "up": {"uv": [7.5, 0.0, 10.75, 1.0], "texture": "#hardware"},
+        "down": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Front metal lip",
+      "from": [2.62, 5.91, 12.83],
+      "to": [13.38, 6.52, 13.76],
+      "faces": {
+        "north": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "east": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "south": {"uv": [5.5, 6.75, 10.5, 8.5], "texture": "#hardware"},
+        "west": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "up": {"uv": [7.5, 0.0, 10.75, 1.0], "texture": "#hardware"},
+        "down": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Heel strip",
+      "from": [3.21, 4.09, 2.48],
+      "to": [12.79, 4.64, 2.91],
+      "faces": {
+        "north": {"uv": [0.0, 1.5, 1.5, 1.875], "texture": "#hardware"},
+        "east": {"uv": [0.0, 1.5, 1.5, 1.875], "texture": "#hardware"},
+        "south": {"uv": [0.0, 1.5, 1.5, 1.875], "texture": "#hardware"},
+        "west": {"uv": [0.0, 1.5, 1.5, 1.875], "texture": "#hardware"},
+        "up": {"uv": [0.0, 1.5, 1.5, 1.875], "texture": "#hardware"},
+        "down": {"uv": [0.0, 1.5, 1.5, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Left hinge",
+      "from": [3.01, 6.24, 2.71],
+      "to": [5.28, 6.93, 3.74],
+      "faces": {
+        "north": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "east": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "south": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "west": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "up": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Right hinge",
+      "from": [10.72, 6.24, 2.71],
+      "to": [12.99, 6.93, 3.74],
+      "faces": {
+        "north": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "east": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "south": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "west": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "up": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [10.375, 1.5, 13.125, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Main key inset",
+      "from": [4.31, 6.48, 8.08],
+      "to": [7.31, 6.63, 10.87],
+      "faces": {
+        "north": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "east": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "south": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "west": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "up": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "down": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Main scan key",
+      "from": [4.57, 6.62, 8.32],
+      "to": [7.05, 6.81, 10.63],
+      "faces": {
+        "north": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "east": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "south": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "west": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"},
+        "up": {"uv": [5.5, 1.5, 6.625, 1.875], "texture": "#hardware"},
+        "down": {"uv": [11.25, 0.0, 15.0, 1.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Scan key lens",
+      "from": [5.27, 6.82, 8.88],
+      "to": [6.55, 6.82, 10.03],
+      "shade": false,
+      "light_emission": 12,
+      "faces": {
+        "up": {"uv": [1.75, 1.5, 3.25, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Control key 1",
+      "from": [8.3, 6.48, 6.19],
+      "to": [9.870000000000001, 6.71, 7.48],
+      "faces": {
+        "north": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "east": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "south": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "west": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "up": {"uv": [7.0, 1.5, 8.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Control key 2",
+      "from": [10.46, 6.48, 6.19],
+      "to": [12.030000000000001, 6.71, 7.48],
+      "faces": {
+        "north": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "east": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "south": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "west": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "up": {"uv": [7.0, 1.5, 8.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Control key 3",
+      "from": [8.3, 6.48, 8.29],
+      "to": [9.870000000000001, 6.71, 9.579999999999998],
+      "faces": {
+        "north": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "east": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "south": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "west": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "up": {"uv": [7.0, 1.5, 8.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Amber scan key",
+      "from": [10.46, 6.48, 8.29],
+      "to": [12.030000000000001, 6.71, 9.579999999999998],
+      "shade": false,
+      "light_emission": 12,
+      "faces": {
+        "north": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "east": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "south": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "west": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "up": {"uv": [3.625, 1.5, 5.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Control key 5",
+      "from": [8.3, 6.48, 10.39],
+      "to": [9.870000000000001, 6.71, 11.68],
+      "faces": {
+        "north": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "east": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "south": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "west": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "up": {"uv": [7.0, 1.5, 8.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Control key 6",
+      "from": [10.46, 6.48, 10.39],
+      "to": [12.030000000000001, 6.71, 11.68],
+      "faces": {
+        "north": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "east": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "south": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "west": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"},
+        "up": {"uv": [7.0, 1.5, 8.125, 1.875], "texture": "#hardware"},
+        "down": {"uv": [8.5, 1.5, 10.0, 1.875], "texture": "#hardware"}
+      }
+    }
+  ]
+}

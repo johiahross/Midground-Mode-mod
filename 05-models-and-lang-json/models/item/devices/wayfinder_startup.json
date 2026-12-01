@@ -1,0 +1,6 @@
+{
+  "parent": "midgroundmode:item/devices/wayfinder_idle",
+  "textures": {
+    "display": "midgroundmode:item/wayfinder_compass_display_startup"
+  }
+}

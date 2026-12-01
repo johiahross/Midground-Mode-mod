@@ -1,0 +1,18 @@
+{
+  "parent": "midgroundmode:item/devices/wayfinder_pose",
+  "textures": {
+    "needle": "midgroundmode:item/wayfinder_compass_needle"
+  },
+  "elements": [
+    {
+      "name": "Compass needle",
+      "from": [4.66, 4.66, 9.45],
+      "to": [11.34, 11.34, 9.45],
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [0, 0, 16, 16], "texture": "#needle"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "gui_light": "front",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "#hardware",
+    "hardware": "midgroundmode:item/wayfinder_compass_hardware"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        18,
+        -15,
+        3
+      ],
+      "translation": [
+        -2.9,
+        4.1,
+        -4.5
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -17,
+        -12,
+        13
+      ],
+      "translation": [
+        0,
+        3.5,
+        1
+      ],
+      "scale": [
+        0.67,
+        0.67,
+        0.67
+      ]
+    }
+  }
+}

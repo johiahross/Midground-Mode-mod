@@ -1,0 +1,17 @@
+{
+  "matter_scanner_open": {
+    "sounds": [
+      "midgroundmode:device/scanner_open"
+    ]
+  },
+  "matter_scanner_scan": {
+    "sounds": [
+      "midgroundmode:device/scanner_scan"
+    ]
+  },
+  "wayfinder_activate": {
+    "sounds": [
+      "midgroundmode:device/wayfinder_activate"
+    ]
+  }
+}

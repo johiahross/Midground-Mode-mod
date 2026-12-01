@@ -1,0 +1,15 @@
+{
+  "parent": "midgroundmode:item/devices/scanner_pose",
+  "elements": [
+    {
+      "name": "Full-bright scanning phosphor",
+      "from": [4.57, 6.815, 4.99],
+      "to": [11.43, 6.815, 11.16],
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "down": {"uv": [11.0, 2.125, 16.0, 5.875], "texture": "#hardware"}
+      }
+    }
+  ]
+}

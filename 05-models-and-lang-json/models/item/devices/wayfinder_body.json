@@ -1,0 +1,491 @@
+{
+  "parent": "midgroundmode:item/devices/wayfinder_pose",
+  "elements": [
+    {
+      "name": "Octagon face",
+      "from": [0.8, 0.8, 9.07],
+      "to": [15.2, 15.2, 9.07],
+      "faces": {
+        "south": {"uv": [0.0, 3.75, 7.5, 11.25], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Stamped rear plate",
+      "from": [0.89, 0.89, 5.25],
+      "to": [15.11, 15.11, 5.25],
+      "faces": {
+        "north": {"uv": [8.0, 3.75, 15.5, 11.25], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 1",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 0},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Graphite grip 1",
+      "from": [5.02, 13.08, 6.24],
+      "to": [10.98, 15.47, 9.38],
+      "rotation": {"origin": [8, 8, 8], "z": 0},
+      "faces": {
+        "north": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "east": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "south": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "west": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Raised iron bezel 1",
+      "from": [5.25, 13.02, 8.72],
+      "to": [10.75, 15.27, 9.96],
+      "rotation": {"origin": [8, 8, 8], "z": 0},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [7.75, 0.0, 11.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Recessed lamp socket 1",
+      "from": [5.93, 13.44, 9.958],
+      "to": [10.07, 14.84, 10.13],
+      "rotation": {"origin": [8, 8, 8], "z": 0},
+      "faces": {
+        "north": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "east": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "south": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "west": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "up": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "down": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Cyan locator lamp 1",
+      "from": [6.19, 13.66, 10.134],
+      "to": [9.81, 14.6, 10.134],
+      "rotation": {"origin": [8, 8, 8], "z": 0},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [2.75, 2.0, 6.0, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 2",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 45},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold mount 1",
+      "from": [5.12, 13.63, 6.39],
+      "to": [10.88, 15.29, 9.39],
+      "rotation": {"origin": [8, 8, 8], "z": 45},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold trim 1",
+      "from": [5.29, 13.79, 8.37],
+      "to": [10.71, 15.2, 9.71],
+      "rotation": {"origin": [8, 8, 8], "z": 45},
+      "faces": {
+        "north": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "east": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "south": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "west": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "up": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 3",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 90},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Graphite grip 3",
+      "from": [5.02, 13.08, 6.24],
+      "to": [10.98, 15.47, 9.38],
+      "rotation": {"origin": [8, 8, 8], "z": 90},
+      "faces": {
+        "north": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "east": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "south": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "west": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Raised iron bezel 3",
+      "from": [5.25, 13.02, 8.72],
+      "to": [10.75, 15.27, 9.96],
+      "rotation": {"origin": [8, 8, 8], "z": 90},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [7.75, 0.0, 11.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Recessed lamp socket 3",
+      "from": [5.93, 13.44, 9.958],
+      "to": [10.07, 14.84, 10.13],
+      "rotation": {"origin": [8, 8, 8], "z": 90},
+      "faces": {
+        "north": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "east": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "south": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "west": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "up": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "down": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Cyan locator lamp 3",
+      "from": [6.19, 13.66, 10.134],
+      "to": [9.81, 14.6, 10.134],
+      "rotation": {"origin": [8, 8, 8], "z": 90},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [2.75, 2.0, 6.0, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 4",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 135},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold mount 3",
+      "from": [5.12, 13.63, 6.39],
+      "to": [10.88, 15.29, 9.39],
+      "rotation": {"origin": [8, 8, 8], "z": 135},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold trim 3",
+      "from": [5.29, 13.79, 8.37],
+      "to": [10.71, 15.2, 9.71],
+      "rotation": {"origin": [8, 8, 8], "z": 135},
+      "faces": {
+        "north": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "east": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "south": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "west": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "up": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 5",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 180},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Graphite grip 5",
+      "from": [5.02, 13.08, 6.24],
+      "to": [10.98, 15.47, 9.38],
+      "rotation": {"origin": [8, 8, 8], "z": 180},
+      "faces": {
+        "north": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "east": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "south": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "west": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Raised iron bezel 5",
+      "from": [5.25, 13.02, 8.72],
+      "to": [10.75, 15.27, 9.96],
+      "rotation": {"origin": [8, 8, 8], "z": 180},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [7.75, 0.0, 11.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Recessed lamp socket 5",
+      "from": [5.93, 13.44, 9.958],
+      "to": [10.07, 14.84, 10.13],
+      "rotation": {"origin": [8, 8, 8], "z": 180},
+      "faces": {
+        "north": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "east": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "south": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "west": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "up": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "down": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Amber power lamp 1",
+      "from": [6.16, 13.66, 10.134],
+      "to": [7.21, 14.6, 10.134],
+      "rotation": {"origin": [8, 8, 8], "z": 180},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [0.0, 2.0, 2.25, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Amber power lamp 2",
+      "from": [7.42, 13.66, 10.134],
+      "to": [8.47, 14.6, 10.134],
+      "rotation": {"origin": [8, 8, 8], "z": 180},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [0.0, 2.0, 2.25, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Amber power lamp 3",
+      "from": [8.68, 13.66, 10.134],
+      "to": [9.73, 14.6, 10.134],
+      "rotation": {"origin": [8, 8, 8], "z": 180},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [0.0, 2.0, 2.25, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 6",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 225},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold mount 5",
+      "from": [5.12, 13.63, 6.39],
+      "to": [10.88, 15.29, 9.39],
+      "rotation": {"origin": [8, 8, 8], "z": 225},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold trim 5",
+      "from": [5.29, 13.79, 8.37],
+      "to": [10.71, 15.2, 9.71],
+      "rotation": {"origin": [8, 8, 8], "z": 225},
+      "faces": {
+        "north": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "east": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "south": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "west": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "up": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 7",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 270},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Graphite grip 7",
+      "from": [5.02, 13.08, 6.24],
+      "to": [10.98, 15.47, 9.38],
+      "rotation": {"origin": [8, 8, 8], "z": 270},
+      "faces": {
+        "north": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "east": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "south": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "west": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [4.0, 0.0, 7.25, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Raised iron bezel 7",
+      "from": [5.25, 13.02, 8.72],
+      "to": [10.75, 15.27, 9.96],
+      "rotation": {"origin": [8, 8, 8], "z": 270},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [7.75, 0.0, 11.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Recessed lamp socket 7",
+      "from": [5.93, 13.44, 9.958],
+      "to": [10.07, 14.84, 10.13],
+      "rotation": {"origin": [8, 8, 8], "z": 270},
+      "faces": {
+        "north": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "east": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "south": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "west": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "up": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"},
+        "down": {"uv": [10.5, 2.0, 13.25, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Cyan locator lamp 7",
+      "from": [6.19, 13.66, 10.134],
+      "to": [9.81, 14.6, 10.134],
+      "rotation": {"origin": [8, 8, 8], "z": 270},
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [2.75, 2.0, 6.0, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Chassis facet 8",
+      "from": [5.050800000000001, 15.100000000000001, 5.25],
+      "to": [10.9492, 15.120000000000001, 9.07],
+      "rotation": {"origin": [8, 8, 8], "z": 315},
+      "faces": {
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold mount 7",
+      "from": [5.12, 13.63, 6.39],
+      "to": [10.88, 15.29, 9.39],
+      "rotation": {"origin": [8, 8, 8], "z": 315},
+      "faces": {
+        "north": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "east": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "south": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "west": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"},
+        "up": {"uv": [0.0, 0.0, 3.5, 1.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Diagonal gold trim 7",
+      "from": [5.29, 13.79, 8.37],
+      "to": [10.71, 15.2, 9.71],
+      "rotation": {"origin": [8, 8, 8], "z": 315},
+      "faces": {
+        "north": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "east": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "south": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "west": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "up": {"uv": [6.5, 2.0, 10.0, 3.5], "texture": "#hardware"},
+        "down": {"uv": [11.5, 0.0, 15.0, 1.5], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Bezel fastener",
+      "from": [4.46, 4.46, 9.068],
+      "to": [4.89, 4.89, 9.26],
+      "faces": {
+        "north": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "east": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "south": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "west": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "up": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "down": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Bezel fastener",
+      "from": [4.46, 11.11, 9.068],
+      "to": [4.89, 11.54, 9.26],
+      "faces": {
+        "north": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "east": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "south": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "west": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "up": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "down": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Bezel fastener",
+      "from": [11.11, 4.46, 9.068],
+      "to": [11.54, 4.89, 9.26],
+      "faces": {
+        "north": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "east": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "south": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "west": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "up": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "down": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"}
+      }
+    },
+    {
+      "name": "Bezel fastener",
+      "from": [11.11, 11.11, 9.068],
+      "to": [11.54, 11.54, 9.26],
+      "faces": {
+        "north": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "east": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "south": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "west": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "up": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"},
+        "down": {"uv": [13.75, 2.0, 14.75, 3.0], "texture": "#hardware"}
+      }
+    }
+  ]
+}

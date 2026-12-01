@@ -1,0 +1,309 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": ["firstperson_righthand", "firstperson_lefthand", "thirdperson_righthand", "thirdperson_lefthand"],
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "midgroundmode:scanner_frame",
+          "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+              {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+              {
+                "type": "minecraft:select",
+                "property": "minecraft:display_context",
+                "cases": [
+                  {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                  {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                ],
+                "fallback": {"type": "minecraft:empty"}
+              },
+              {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_lid"}
+            ]
+          },
+          "entries": [
+            {
+              "threshold": 1,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "midgroundmode:item/devices/scanner_lid",
+                    "transformation": {
+                      "translation": [0.0, -0.01339559, 0.03015044],
+                      "left_rotation": [-0.0348995, 0, 0, 0.99939083],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.00625, -0.02125],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            },
+            {
+              "threshold": 2,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "midgroundmode:item/devices/scanner_lid",
+                    "transformation": {
+                      "translation": [0.0, -0.03564403, 0.10090639],
+                      "left_rotation": [-0.11320321, 0, 0, 0.99357186],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.01375, -0.044375],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            },
+            {
+              "threshold": 3,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "midgroundmode:item/devices/scanner_lid",
+                    "transformation": {
+                      "translation": [0.0, -0.04737466, 0.22374063],
+                      "left_rotation": [-0.2419219, 0, 0, 0.97029573],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.0225, -0.063125],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            },
+            {
+              "threshold": 4,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "midgroundmode:item/devices/scanner_lid",
+                    "transformation": {
+                      "translation": [0.0, -0.0161481, 0.37661191],
+                      "left_rotation": [-0.39874907, 0, 0, 0.91706007],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.031875, -0.08375],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            },
+            {
+              "threshold": 5,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "midgroundmode:item/devices/scanner_lid",
+                    "transformation": {
+                      "translation": [0.0, 0.07398104, 0.5234314],
+                      "left_rotation": [-0.5591929, 0, 0, 0.82903757],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.0375, -0.096875],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            },
+            {
+              "threshold": 6,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "midgroundmode:item/devices/scanner_lid",
+                    "transformation": {
+                      "translation": [0.0, 0.18187103, 0.6122274],
+                      "left_rotation": [-0.67559021, 0, 0, 0.73727734],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.04125, -0.106875],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            },
+            {
+              "threshold": 7,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:model",
+                    "model": "midgroundmode:item/devices/scanner_lid",
+                    "transformation": {
+                      "translation": [0.0, 0.3030197, 0.66354016],
+                      "left_rotation": [-0.77162458, 0, 0, 0.63607822],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.044375, -0.11375],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            },
+            {
+              "threshold": 8,
+              "model": {
+                "type": "minecraft:composite",
+                "models": [
+                  {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_base"},
+                  {
+                    "type": "minecraft:select",
+                    "property": "minecraft:display_context",
+                    "cases": [
+                      {"when": "firstperson_righthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "scanner": true}}},
+                      {"when": "firstperson_lefthand", "model": {"type": "minecraft:special", "base": "midgroundmode:item/devices/scanner_pose", "model": {"type": "midgroundmode:device_grip", "left_hand": true, "scanner": true}}}
+                    ],
+                    "fallback": {"type": "minecraft:empty"}
+                  },
+                  {
+                    "type": "minecraft:composite",
+                    "models": [
+                      {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_lid"},
+                      {"type": "minecraft:model", "model": "midgroundmode:item/devices/scanner_screen"}
+                    ],
+                    "transformation": {
+                      "translation": [0.0, 0.36776231, 0.67607231],
+                      "left_rotation": [-0.81411552, 0, 0, 0.58070296],
+                      "scale": [1, 1, 1],
+                      "right_rotation": [0, 0, 0, 1]
+                    }
+                  }
+                ],
+                "transformation": {
+                  "translation": [0.0, 0.04625, -0.116875],
+                  "left_rotation": [0.0, 0, 0, 1.0],
+                  "scale": [1, 1, 1],
+                  "right_rotation": [0, 0, 0, 1]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {"type": "minecraft:model", "model": "midgroundmode:item/scanner_pick"}
+  }
+}

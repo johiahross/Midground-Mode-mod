@@ -1,0 +1,44 @@
+{
+  "gui_light": "front",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "#hardware",
+    "hardware": "midgroundmode:item/scanner_pick_hardware"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        27,
+        -14,
+        2
+      ],
+      "translation": [
+        -3.7,
+        5.8,
+        -3.2
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -9,
+        -15,
+        8
+      ],
+      "translation": [
+        0,
+        4.2,
+        1
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    }
+  }
+}
